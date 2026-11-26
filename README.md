@@ -11,10 +11,11 @@ Não chamam o Supabase, não chamam endpoints, não gravam em `EnadeX_Backend/`.
 
 | Pasta | Conteúdo |
 |---|---|
-| `scripts/` | Scripts de análise A0–A8 (ainda não escritos) |
+| `scripts/` | Scripts de análise A0–A8 e módulos comuns (`_comum.py`, `_alvo.py`, `_escada.py`); rodar com o Python do `.venv` do backend |
 | `saida/` | CSVs e resumos gerados pelos scripts |
 | `figuras/` | Figuras do artigo: `gerar_figuras.py` lê `saida/`, gera HTML + SVG com a identidade do front-end e exporta PNG (2×) com o Chromium headless do Playwright |
 | `referencias/` | PDFs das referências do novo argumento (não versionados, ver `.gitignore`) |
+| `backup_supabase_*/` | Cópias das tabelas de resultado do Supabase antes de cada reprocessamento (não versionadas) |
 
 ## Documentos de decisão (ficam na documentação, só locais)
 
