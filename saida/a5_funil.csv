@@ -1,0 +1,9 @@
+etapa,alunos,cursos
+"Inscritos nos grupos 4004 e 4006, Brasil (arq1)",25522,753
+Inscritos no recorte Norte + Nordeste (arq1),6303,190
+Presentes com resultado válido (TP_PRES = 555),4498,176
+Com NT_GER preenchida,4491,169
+Com NT_GER > 0,4488,169
+Regressão: cursos com ≥ 5 alunos (NT_GER > 0),4464,161
+"Agrupamento: cursos com ≥ 5 alunos (NT_GER preenchida, inclui zeros)",4467,161
+"Associação: alunos com os 6 itens válidos, em cursos com faixa de desempenho (sem piso)",4657,169

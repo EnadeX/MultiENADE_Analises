@@ -1,0 +1,15 @@
+variável,rótulo,média |SHAP| (pts),direção (corr valor × SHAP),efeito típico Q4 − Q1 (pts),média |SHAP| 100% (alvo c),média |SHAP| produção (nota bruta),direção produção
+QE_I13_B,bolsa de iniciação científica (proporção),1.923,0.777,4.125,2.177,1.514,0.72
+QE_I13_A,nenhuma bolsa acadêmica (proporção),1.112,-0.917,-2.66,1.175,1.072,-0.891
+PCA_ECON_1,"1º componente econômico (renda, situação financeira, trabalho)",1.111,0.862,2.673,1.219,1.735,0.835
+QE_I04_media,escolaridade do pai (média 0 = nenhuma … 5 = pós-graduação),0.61,0.888,1.719,0.596,0.449,0.869
+PCA_ECON_2,2º componente econômico,0.499,0.802,1.228,0.501,0.265,0.628
+QE_I24_A,"idioma estrangeiro na instituição, só presencial (proporção)",0.366,0.735,0.99,0.327,0.503,0.782
+QE_I57,professores demonstraram domínio dos conteúdos (média 1–6),0.321,0.879,1.002,0.342,0.352,0.875
+QE_I13_D,bolsa de monitoria/tutoria (proporção),0.261,0.757,0.59,0.191,0.237,0.76
+QE_I19_B,maior incentivo para cursar veio dos pais (proporção),0.241,0.757,0.584,0.23,0.28,0.725
+QE_I15_E,ingresso por cota com dois ou mais critérios (proporção),0.231,0.749,0.486,0.333,0.358,0.7
+CO_TURNO_GRADUACAO_4,turno noturno (proporção),0.175,0.33,0.169,0.179,0.354,0.561
+QE_I11_A,"nenhum financiamento, curso gratuito (proporção)",0.133,0.834,0.286,0.097,0.173,0.825
+QE_I15_C,ingresso por cota de renda (proporção),0.062,-0.446,-0.098,0.078,0.078,0.058
+QE_I12_A,nenhum auxílio de permanência (proporção),0.055,-0.379,-0.082,0.058,0.113,-0.696

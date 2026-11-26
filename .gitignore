@@ -1,0 +1,8 @@
+# PDFs de terceiros e saídas pesadas
+referencias/*.pdf
+__pycache__/
+.venv/
+*.pyc
+
+# Cópias de tabelas do Supabase (dados do banco de produção): só locais
+backup_supabase_*/

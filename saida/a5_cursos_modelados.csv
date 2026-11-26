@@ -1,0 +1,162 @@
+CO_CURSO,QT_ALUNOS,NT_GER,CO_GRUPO,area,CO_CATEGAD,categoria,tipo,CO_ORGACAD,organizacao,CO_REGIAO_CURSO,regiao,CO_UF_CURSO,uf,CO_MODALIDADE,modalidade
+101830,20,37.089999999999996,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,26,PE,1,Presencial
+101942,69,35.676811594202896,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,27,AL,1,Presencial
+102590,11,41.91818181818182,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,22,PI,1,Presencial
+103062,35,42.34,4006,Sistemas de Informação,2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+1032473,5,38.06,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,1,Norte,11,RO,1,Presencial
+104360,17,32.11176470588235,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+1047907,19,34.689473684210526,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+10515,9,37.06666666666667,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+106167,43,36.913953488372094,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+106996,95,27.101052631578945,4004,Ciência da Computação (bacharelado),5,Privada sem fins lucrativos,Privada,10020,Centro Universitário,1,Norte,13,AM,1,Presencial
+1070485,17,31.058823529411764,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,22,PI,1,Presencial
+107360,46,38.31304347826087,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,25,PB,1,Presencial
+107422,20,32.305,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10022,Faculdade,2,Nordeste,23,CE,1,Presencial
+107920,19,24.76842105263158,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,21,MA,1,Presencial
+108660,68,29.325,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,22,PI,0,EaD
+1101244,44,40.29772727272727,4006,Sistemas de Informação,1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,27,AL,1,Presencial
+1102628,53,44.18490566037736,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,26,PE,1,Presencial
+1103723,11,35.309090909090905,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10022,Faculdade,2,Nordeste,29,BA,1,Presencial
+1108692,15,40.093333333333334,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,29,BA,1,Presencial
+1117717,10,32.69,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,24,RN,1,Presencial
+1118057,24,43.15,4006,Sistemas de Informação,1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,29,BA,1,Presencial
+112086,19,34.257894736842104,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,1,Norte,13,AM,1,Presencial
+1132918,24,46.145833333333336,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+113455,21,32.10952380952381,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,27,AL,0,EaD
+1136142,110,44.54818181818182,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,26,PE,1,Presencial
+113687,13,32.223076923076924,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,26,PE,0,EaD
+113813,12,44.15,4006,Sistemas de Informação,1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,21,MA,1,Presencial
+1139692,12,42.96666666666667,4006,Sistemas de Informação,2,Pública Estadual,Pública,10028,Universidade,1,Norte,17,TO,1,Presencial
+11452,75,44.507999999999996,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,21,MA,1,Presencial
+114616,25,35.62,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,26,PE,1,Presencial
+1148708,20,35.005,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,17,TO,1,Presencial
+11554,20,47.64,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,1,Norte,12,AC,1,Presencial
+1161716,8,31.7625,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+1166783,10,36.87,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,21,MA,1,Presencial
+116770,39,40.656410256410254,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,24,RN,1,Presencial
+117022,19,40.705263157894734,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,21,MA,1,Presencial
+11730,36,38.30277777777778,4004,Ciência da Computação (bacharelado),5,Privada sem fins lucrativos,Privada,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+117532,17,42.705882352941174,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,12,AC,1,Presencial
+1181115,46,30.819565217391304,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,23,CE,1,Presencial
+1181327,18,42.150000000000006,4006,Sistemas de Informação,1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,28,SE,1,Presencial
+118420,63,45.91269841269841,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,26,PE,1,Presencial
+118468,20,44.695,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,26,PE,1,Presencial
+1187671,20,33.2,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,1,Norte,15,PA,1,Presencial
+118994,22,27.736363636363638,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,17,TO,1,Presencial
+1190071,66,34.21666666666667,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,25,PB,1,Presencial
+1190145,6,27.7,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,22,PI,1,Presencial
+1203177,10,31.07,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,29,BA,1,Presencial
+1204325,20,37.15,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,22,PI,1,Presencial
+12313,23,54.96521739130435,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,24,RN,1,Presencial
+1258063,8,25.6125,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,25,PB,1,Presencial
+1265453,23,31.182608695652174,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,25,PB,1,Presencial
+1267543,33,37.733333333333334,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,1,Norte,16,AP,1,Presencial
+1269545,18,37.355555555555554,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,21,MA,1,Presencial
+1270596,29,37.689655172413794,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+1272079,16,44.71875,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+1283028,21,37.45238095238095,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10022,Faculdade,2,Nordeste,21,MA,1,Presencial
+1288002,21,49.561904761904756,4004,Ciência da Computação (bacharelado),5,Privada sem fins lucrativos,Privada,10022,Faculdade,2,Nordeste,26,PE,1,Presencial
+1288839,30,35.19666666666667,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,27,AL,1,Presencial
+1299927,11,38.945454545454545,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+1300284,9,24.666666666666668,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10022,Faculdade,1,Norte,16,AP,1,Presencial
+1300429,11,41.945454545454545,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+1306689,37,30.82972972972973,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+1314243,40,37.43,4006,Sistemas de Informação,1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,23,CE,1,Presencial
+1315444,7,34.55714285714286,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10028,Universidade,2,Nordeste,24,RN,1,Presencial
+1318224,17,34.71176470588235,4006,Sistemas de Informação,1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",1,Norte,17,TO,1,Presencial
+13216,29,51.49655172413794,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,27,AL,1,Presencial
+1322390,54,26.26851851851852,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+1322665,19,32.08421052631579,4004,Ciência da Computação (bacharelado),5,Privada sem fins lucrativos,Privada,10022,Faculdade,2,Nordeste,25,PB,1,Presencial
+13277,60,48.769999999999996,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+1330347,34,43.29705882352941,4006,Sistemas de Informação,2,Pública Estadual,Pública,10028,Universidade,1,Norte,13,AM,1,Presencial
+13401,64,42.8734375,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,25,PB,1,Presencial
+13446,94,44.731914893617024,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,25,PB,1,Presencial
+1351760,26,31.876923076923074,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,22,PI,1,Presencial
+13595,123,48.35609756097561,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,26,PE,1,Presencial
+1376131,16,32.03125,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,23,CE,1,Presencial
+1376181,44,35.10227272727273,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10020,Centro Universitário,1,Norte,13,AM,1,Presencial
+1379275,6,45.65,4006,Sistemas de Informação,1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,29,BA,1,Presencial
+1385488,14,36.728571428571435,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+1385942,16,33.625,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,27,AL,1,Presencial
+13980,32,44.85625,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+1403879,8,29.35,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+1427745,21,35.51428571428572,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+18558,16,34.41875,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,22,PI,1,Presencial
+18559,28,40.392857142857146,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,22,PI,1,Presencial
+18584,43,33.872093023255815,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+18671,16,38.30625,4006,Sistemas de Informação,2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+18683,29,38.741379310344826,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10028,Universidade,2,Nordeste,28,SE,1,Presencial
+18903,19,38.05263157894737,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,27,AL,1,Presencial
+19042,20,37.795,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+19047,57,33.454385964912284,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,25,PB,1,Presencial
+20030,61,34.51311475409836,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+20239,24,45.13333333333333,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+20756,6,26.983333333333334,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,22,PI,1,Presencial
+20933,17,36.98235294117647,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,24,RN,1,Presencial
+21464,18,41.827777777777776,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+22047,21,36.32857142857143,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10028,Universidade,2,Nordeste,24,RN,1,Presencial
+2209,67,40.6089552238806,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,23,CE,1,Presencial
+317,82,41.98170731707317,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,28,SE,1,Presencial
+318882,8,33.1,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,1,Norte,11,RO,1,Presencial
+37862,57,27.828070175438597,4004,Ciência da Computação (bacharelado),3,Pública Municipal,Pública,10022,Faculdade,2,Nordeste,26,PE,1,Presencial
+40343,14,36.84285714285714,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10028,Universidade,2,Nordeste,28,SE,1,Presencial
+41238,33,38.71818181818182,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,1,Norte,17,TO,1,Presencial
+43664,46,26.19782608695652,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10028,Universidade,1,Norte,13,AM,1,Presencial
+46377,8,33.725,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+47051,18,36.06111111111111,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,27,AL,1,Presencial
+47069,23,38.00869565217391,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+47505,15,37.306666666666665,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,22,PI,1,Presencial
+48205,56,24.603571428571428,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+48675,11,36.07272727272727,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,29,BA,1,Presencial
+49054,30,37.43,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+49071,10,33.44,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,25,PB,1,Presencial
+5000135,71,41.78169014084507,4006,Sistemas de Informação,1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,23,CE,1,Presencial
+5000143,56,39.04642857142857,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10026,"Instituto Federal de Educação, Ciência e Tecnologia",2,Nordeste,23,CE,1,Presencial
+50082,10,40.489999999999995,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,21,MA,1,Presencial
+50981,10,31.93,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,22,PI,1,Presencial
+51020,5,40.339999999999996,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,29,BA,1,Presencial
+513,45,45.15555555555556,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,22,PI,1,Presencial
+53331,7,47.042857142857144,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,29,BA,1,Presencial
+53333,14,37.957142857142856,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,29,BA,1,Presencial
+53342,10,50.269999999999996,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+54934,11,41.627272727272725,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,29,BA,1,Presencial
+55402,15,36.526666666666664,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10028,Universidade,2,Nordeste,21,MA,1,Presencial
+55777,26,38.84230769230769,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,1,Norte,11,RO,1,Presencial
+56172,17,40.252941176470586,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+57606,10,32.71,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,24,RN,1,Presencial
+57612,6,38.333333333333336,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,29,BA,1,Presencial
+58808,24,24.65416666666667,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10022,Faculdade,1,Norte,17,TO,1,Presencial
+59122,18,40.28333333333333,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+62484,44,47.78863636363636,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,1,Norte,13,AM,1,Presencial
+64664,43,41.486046511627904,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,25,PB,1,Presencial
+67092,7,33.94285714285714,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,26,PE,1,Presencial
+67601,18,39.327777777777776,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,14,RR,1,Presencial
+68930,13,41.51538461538462,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+73140,15,40.440000000000005,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,29,BA,1,Presencial
+74737,18,31.38888888888889,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,1,Norte,11,RO,1,Presencial
+81210,6,37.516666666666666,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10020,Centro Universitário,1,Norte,17,TO,1,Presencial
+83388,22,32.28636363636363,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+86326,12,39.4,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,1,Norte,15,PA,1,Presencial
+87396,12,40.09166666666666,4006,Sistemas de Informação,2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,26,PE,1,Presencial
+88068,9,29.866666666666667,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,29,BA,1,Presencial
+88084,38,28.21578947368421,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,22,PI,1,Presencial
+90030,23,38.47391304347826,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+91181,12,32.050000000000004,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,23,CE,1,Presencial
+91262,5,43.32,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,2,Nordeste,24,RN,1,Presencial
+9414,28,34.23571428571429,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,11,RO,1,Presencial
+9425,22,31.05909090909091,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,15,PA,1,Presencial
+9440,15,43.586666666666666,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,17,TO,1,Presencial
+94762,90,34.696666666666665,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,26,PE,1,Presencial
+95017,44,41.13181818181818,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,28,SE,1,Presencial
+95175,42,36.7,4006,Sistemas de Informação,5,Privada sem fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
+968,75,34.39866666666667,4004,Ciência da Computação (bacharelado),5,Privada sem fins lucrativos,Privada,10028,Universidade,2,Nordeste,26,PE,1,Presencial
+97443,23,43.69565217391305,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+97778,28,40.61785714285714,4006,Sistemas de Informação,2,Pública Estadual,Pública,10028,Universidade,2,Nordeste,29,BA,1,Presencial
+98013,6,40.766666666666666,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,21,MA,1,Presencial
+98305,22,38.550000000000004,4004,Ciência da Computação (bacharelado),1,Pública Federal,Pública,10028,Universidade,1,Norte,14,RR,1,Presencial
+98595,49,41.17551020408163,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,13,AM,1,Presencial
+98665,15,27.10666666666667,4004,Ciência da Computação (bacharelado),2,Pública Estadual,Pública,10028,Universidade,1,Norte,14,RR,1,Presencial
+98764,17,24.529411764705884,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10022,Faculdade,2,Nordeste,27,AL,1,Presencial
+98957,14,26.214285714285715,4004,Ciência da Computação (bacharelado),4,Privada com fins lucrativos,Privada,10020,Centro Universitário,1,Norte,13,AM,1,Presencial
+99406,15,48.96,4006,Sistemas de Informação,1,Pública Federal,Pública,10028,Universidade,2,Nordeste,28,SE,1,Presencial
+99820,19,45.4,4006,Sistemas de Informação,4,Privada com fins lucrativos,Privada,10020,Centro Universitário,2,Nordeste,23,CE,1,Presencial
