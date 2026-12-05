@@ -29,7 +29,7 @@ Antes de qualquer medida, cada script confere se a base reproduz os resultados p
 
 | Pasta | Conteúdo |
 |---|---|
-| `scripts/` | Scripts de análise A0–A9 e módulos comuns (`_comum.py`, `_alvo.py`, `_escada.py`) |
+| `scripts/` | Scripts de verificação A0–A9, scripts da reconstrução da fase exploratória (`e*.py`) e módulos comuns (`_comum.py`, `_alvo.py`, `_escada.py`, `_exploracao.py`) |
 | `saida/` | CSVs e resumos gerados pelos scripts (dados agregados por curso, sem dados individuais) |
 | `figuras/` | Figuras do artigo: HTML de origem e PNG (2×) |
 | `referencias/` | PDFs das referências (não versionados, ver `.gitignore`) |
@@ -48,6 +48,27 @@ Antes de qualquer medida, cada script confere se a base reproduz os resultados p
 | `a9_complementares.py` | Análises descritivas complementares (sem critério de decisão prévio) |
 
 Os critérios de decisão citados nos cabeçalhos dos scripts (C0–C9, D1–D6, L3–L8) estão descritos nas seções 3.5 a 3.8 do artigo.
+
+### Reconstrução da fase exploratória
+
+Os scripts originais da fase exploratória não foram preservados. Os scripts `e*.py` refazem cada etapa a partir
+dos registros do processo (`EnadeX_Backend/multi_enade/EXPLORACAO_MODELO_{REGRESSAO,CLUSTERS,ASSOCIACAO}.md`) e
+gravam, ao lado de cada número, o valor do registro. O resumo, com a fidelidade de cada etapa e as decisões que se
+sustentam, está em `saida/e_resumo_fase_exploratoria.md` (artigo, seções 3.6 e 3.9).
+
+| Script | Etapa refeita |
+|---|---|
+| `e1_ponto_de_partida.py` | Quatro variáveis originais, hiperparâmetros × variáveis, filtro antigo dos itens de percepção |
+| `e2_algoritmos.py` | Nove algoritmos com `GridSearchCV`, com as 13 variáveis da época |
+| `e2b_algoritmos_condicoes_finais.py` | Os nove algoritmos nas condições finais (nota centrada, 14 variáveis, 50 divisões) e o critério da seção 3.8 |
+| `e3_dispersao_institucional.py` | Dispersão das respostas × variáveis institucionais |
+| `e4_mais_variaveis.py` | Mais dez variáveis (até 93 colunas) |
+| `e5_tamanho_selecao.py` | Tamanho do conjunto selecionado (as 15 variáveis) |
+| `e6_nacional_regional.py` | Treino nacional × regional, em uma e em 50 divisões |
+| `e7_pca_economico.py` | PCA nas três variáveis econômicas |
+| `e8_pca_grupos.py` | PCA em outros grupos de perguntas |
+| `ec_exploracao_clusters.py` | Entradas do agrupamento (nota, renda, financiamento) e `n_init` |
+| `ea_exploracao_associacao.py` | Limiares das regras, validação em metades e funil de publicação |
 
 ## Referências
 
